@@ -61,7 +61,7 @@ For the schema, validation tests, and architecture documentation, see the [`sche
 
 ## Reference validation, release and reporting
 
-- [Local reference validation and support](INSTALL-AND-SUPPORT.md) — synthetic examples only; no production testing or deployment is authorized by this guide.
+- [Public sanitized reference validation and support](INSTALL-AND-SUPPORT.md) — synthetic examples only; no production testing or deployment is authorized by this guide.
 - [Release notes](RELEASE_NOTES.md) and [changelog](CHANGELOG.md) — reference version and verification scope.
 - [Security policy](SECURITY.md) — report sensitive concerns privately to the repository owner using the contact above, not in public issues.
 - [Citation metadata](CITATION.cff) — cite the sanitized reference with its version.
