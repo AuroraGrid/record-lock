@@ -57,4 +57,13 @@ Canonical site: https://kahrelum.com
 
 ## Technical details
 
-For the schema, validation tests, and architecture documentation, see the `schema/`, `docs/`, and `tests/` folders in this repository.
+For the schema, validation tests, and architecture documentation, see the [`schema/`](schema/), [`docs/`](docs/), and [`tests/`](tests/) folders in this repository.
+
+## Reference validation, release and reporting
+
+- [Public sanitized reference validation and support](INSTALL-AND-SUPPORT.md) — synthetic examples only; no production testing or deployment is authorized by this guide.
+- [Release notes](RELEASE_NOTES.md) and [changelog](CHANGELOG.md) — reference version and verification scope.
+- [Security policy](SECURITY.md) — report sensitive concerns privately to the repository owner using the contact above, not in public issues.
+- [Citation metadata](CITATION.cff) — cite the sanitized reference with its version.
+
+A public repository is not itself a license grant. No explicit repository license is present; obtain permission from the owner before reuse or redistribution that requires it.

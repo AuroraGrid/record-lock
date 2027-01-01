@@ -1,6 +1,6 @@
 # RECORD LOCK — local reference validation and support
 
-This is a proposed private documentation supplement for the sanitized public reference repository. It does not authorize publication or deployment. Only fictional schema/example material is supported by this guide; do not use restricted documents, production records, or credentials.
+This guide documents local validation of the sanitized public reference repository. It does not authorize production testing or deployment. Only fictional schema/example material is supported by this guide; do not use restricted documents, production records, or credentials.
 
 ## Dependencies
 
@@ -19,4 +19,4 @@ Run from the checked-out repository root. The existing validator reads the synth
 
 Record the exact commit, Python version, dependency versions, test process exit status and evidence scope. Refer to `docs/ARCHITECTURE.md`, `docs/CLAIM_SCHEMA.md`, and `SECURITY.md` in the source. Report only sanitized minimal evidence privately to the repository owner through its established reporting route. Do not include sensitive source documents, secrets or active vulnerabilities in public issues.
 
-Deployment and production testing are out of scope. The existing public Vercel integration requires separate containment and approval before repository changes are promoted; no publication is authorized by this guide.
+Deployment and production testing are out of scope. The existing public Vercel integration requires separate containment and approval before repository changes are promoted; this guide does not authorize publication of restricted material or production deployment.
